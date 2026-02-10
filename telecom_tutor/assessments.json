@@ -1,0 +1,23 @@
+{
+  "assessments": [
+    {
+      "id": "plan-001",
+      "title": "Fundamentals of Cellular Networks",
+      "description": "Short-answer items covering basic cellular concepts.",
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Explain the purpose of a handover in a cellular network and briefly describe two types of handover.",
+          "reference_answer": "A handover transfers an active call or data session from one cell (base station) to another to maintain connectivity when a user moves. Two types: hard handover (break-before-make) where the old connection is broken before a new one is made; soft handover (make-before-break) where multiple connections exist simultaneously and the best link is chosen.",
+          "concepts": ["handover", "hard handover", "soft handover", "cell mobility"]
+        },
+        {
+          "id": "q2",
+          "prompt": "What is frequency reuse and why is it important in cellular systems?",
+          "reference_answer": "Frequency reuse is the practice of using the same frequency channels in different cells separated by sufficient distance to avoid interference. It increases overall system capacity by allowing spectrum to be reused across the network.",
+          "concepts": ["frequency reuse", "capacity", "interference"]
+        }
+      ]
+    }
+  ]
+}
